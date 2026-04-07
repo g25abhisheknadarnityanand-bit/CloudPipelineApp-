@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CloudPipelineApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba71a64b8e3775d9cc205337962ba887c11caea1")]
 [assembly: System.Reflection.AssemblyProductAttribute("CloudPipelineApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CloudPipelineApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
